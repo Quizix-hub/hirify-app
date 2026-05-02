@@ -78,7 +78,7 @@ export default function NewJobPage() {
             value={form.title}
             onChange={(e) => setForm({ ...form, title: e.target.value })}
             placeholder="Ex: Comptable Senior, Développeur Web, Chargé de Communication..."
-            className="w-full border border-gray-200 rounded-xl px-4 py-3 text-[#0A1628] focus:outline-none focus:ring-2 focus:ring-[#00C2A8] focus:border-transparent"
+            className="w-full border border-gray-200 rounded-xl px-4 py-3 text-[#0A1628] focus:outline-none focus:ring-2 focus:ring-[#2563EB] focus:border-transparent"
           />
         </div>
 
@@ -92,7 +92,7 @@ export default function NewJobPage() {
             onChange={(e) => setForm({ ...form, description: e.target.value })}
             placeholder="Décrivez les missions, responsabilités et le contexte du poste..."
             rows={5}
-            className="w-full border border-gray-200 rounded-xl px-4 py-3 text-[#0A1628] focus:outline-none focus:ring-2 focus:ring-[#00C2A8] focus:border-transparent resize-none"
+            className="w-full border border-gray-200 rounded-xl px-4 py-3 text-[#0A1628] focus:outline-none focus:ring-2 focus:ring-[#2563EB] focus:border-transparent resize-none"
           />
         </div>
 
@@ -106,7 +106,7 @@ export default function NewJobPage() {
             value={form.required_skills}
             onChange={(e) => setForm({ ...form, required_skills: e.target.value })}
             placeholder="Ex: Excel, Sage Comptabilité, OHADA, Reporting financier"
-            className="w-full border border-gray-200 rounded-xl px-4 py-3 text-[#0A1628] focus:outline-none focus:ring-2 focus:ring-[#00C2A8] focus:border-transparent"
+            className="w-full border border-gray-200 rounded-xl px-4 py-3 text-[#0A1628] focus:outline-none focus:ring-2 focus:ring-[#2563EB] focus:border-transparent"
           />
           <p className="text-xs text-gray-400 mt-1">Séparez les compétences par des virgules</p>
         </div>
@@ -118,7 +118,7 @@ export default function NewJobPage() {
           <select
             value={form.experience_level}
             onChange={(e) => setForm({ ...form, experience_level: e.target.value })}
-            className="w-full border border-gray-200 rounded-xl px-4 py-3 text-[#0A1628] focus:outline-none focus:ring-2 focus:ring-[#00C2A8] focus:border-transparent bg-white"
+            className="w-full border border-gray-200 rounded-xl px-4 py-3 text-[#0A1628] focus:outline-none focus:ring-2 focus:ring-[#2563EB] focus:border-transparent bg-white"
           >
             <option>Junior</option>
             <option>Intermédiaire</option>
@@ -136,7 +136,7 @@ export default function NewJobPage() {
             value={form.location}
             onChange={(e) => setForm({ ...form, location: e.target.value })}
             placeholder="Ex: Dakar, Abidjan, Télétravail..."
-            className="w-full border border-gray-200 rounded-xl px-4 py-3 text-[#0A1628] focus:outline-none focus:ring-2 focus:ring-[#00C2A8] focus:border-transparent"
+            className="w-full border border-gray-200 rounded-xl px-4 py-3 text-[#0A1628] focus:outline-none focus:ring-2 focus:ring-[#2563EB] focus:border-transparent"
           />
         </div>
 
@@ -149,7 +149,7 @@ export default function NewJobPage() {
             onChange={(e) => setForm({ ...form, notes: e.target.value })}
             placeholder="Informations complémentaires (salaire, avantages, critères spécifiques...)"
             rows={3}
-            className="w-full border border-gray-200 rounded-xl px-4 py-3 text-[#0A1628] focus:outline-none focus:ring-2 focus:ring-[#00C2A8] focus:border-transparent resize-none"
+            className="w-full border border-gray-200 rounded-xl px-4 py-3 text-[#0A1628] focus:outline-none focus:ring-2 focus:ring-[#2563EB] focus:border-transparent resize-none"
           />
         </div>
 
@@ -161,7 +161,7 @@ export default function NewJobPage() {
           <button
             type="submit"
             disabled={loading}
-            className="flex-1 bg-[#00C2A8] text-white py-3 rounded-xl font-bold hover:bg-[#00a893] transition-colors disabled:opacity-60"
+            className="flex-1 bg-[#2563EB] text-white py-3 rounded-xl font-bold hover:bg-[#1D4ED8] transition-colors disabled:opacity-60"
           >
             {loading ? 'Création...' : 'Créer l\'offre'}
           </button>

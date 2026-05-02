@@ -58,7 +58,7 @@ export default function TrackerClient({ jobs, candidates: initial }: { jobs: Job
         <select
           value={filterJobId}
           onChange={(e) => setFilterJobId(e.target.value)}
-          className="border border-gray-200 rounded-xl px-4 py-2.5 text-sm text-[#0A1628] bg-white focus:outline-none focus:ring-2 focus:ring-[#00C2A8]"
+          className="border border-gray-200 rounded-xl px-4 py-2.5 text-sm text-[#0A1628] bg-white focus:outline-none focus:ring-2 focus:ring-[#2563EB]"
         >
           <option value="">Toutes les offres</option>
           {jobs.map((job) => (
@@ -100,7 +100,7 @@ export default function TrackerClient({ jobs, candidates: initial }: { jobs: Job
                               {...provided.dragHandleProps}
                               className={`bg-white border rounded-xl p-3 cursor-grab active:cursor-grabbing transition-shadow ${
                                 snapshot.isDragging
-                                  ? 'shadow-lg border-[#00C2A8]'
+                                  ? 'shadow-lg border-[#2563EB]'
                                   : 'border-gray-100 shadow-sm hover:shadow-md'
                               }`}
                             >

@@ -28,7 +28,7 @@ export default async function DemoRequestsPage() {
       <div className="mb-8">
         <h2 className="font-semibold text-[#0A1628] mb-4">
           En attente
-          <span className="ml-2 bg-[#00C2A8]/10 text-[#00a893] text-xs px-2 py-0.5 rounded-full font-medium">
+          <span className="ml-2 bg-[#2563EB]/10 text-[#1D4ED8] text-xs px-2 py-0.5 rounded-full font-medium">
             {pending.length}
           </span>
         </h2>

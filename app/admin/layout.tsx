@@ -17,7 +17,7 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
               Demandes de démo
             </Link>
           </div>
-          <span className="text-xs text-[#00C2A8] font-semibold uppercase tracking-wider">Admin</span>
+          <span className="text-xs text-[#2563EB] font-semibold uppercase tracking-wider">Admin</span>
         </div>
       </nav>
       <main className="max-w-7xl mx-auto px-4 sm:px-6 py-8">{children}</main>

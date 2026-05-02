@@ -20,7 +20,7 @@ export default function MarkHandledButton({ requestId }: { requestId: string }) 
     <button
       onClick={handle}
       disabled={loading}
-      className="text-xs font-semibold bg-[#00C2A8]/10 text-[#00a893] px-3 py-1.5 rounded-lg hover:bg-[#00C2A8]/20 transition-colors disabled:opacity-50"
+      className="text-xs font-semibold bg-[#2563EB]/10 text-[#1D4ED8] px-3 py-1.5 rounded-lg hover:bg-[#2563EB]/20 transition-colors disabled:opacity-50"
     >
       {loading ? '...' : 'Marquer comme traité'}
     </button>

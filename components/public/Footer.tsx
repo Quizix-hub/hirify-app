@@ -10,13 +10,13 @@ export default function Footer() {
         </div>
 
         <div className="flex flex-col items-center md:items-end gap-2 text-sm text-gray-400">
-          <a href="mailto:contact@hirify.com" className="hover:text-[#00C2A8] transition-colors">
+          <a href="mailto:contact@hirify.com" className="hover:text-[#2563EB] transition-colors">
             contact@hirify.com
           </a>
-          <a href="https://wa.me/221000000000" target="_blank" rel="noopener noreferrer" className="hover:text-[#00C2A8] transition-colors">
+          <a href="https://wa.me/221000000000" target="_blank" rel="noopener noreferrer" className="hover:text-[#2563EB] transition-colors">
             WhatsApp
           </a>
-          <Link href="/politique-de-confidentialite" className="hover:text-[#00C2A8] transition-colors">
+          <Link href="/politique-de-confidentialite" className="hover:text-[#2563EB] transition-colors">
             Politique de confidentialité
           </Link>
           <p>© 2025 Hirify. Tous droits réservés.</p>

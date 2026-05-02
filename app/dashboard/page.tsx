@@ -82,7 +82,7 @@ export default async function DashboardPage() {
           </Link>
           <Link
             href="/dashboard/upload"
-            className="bg-[#00C2A8] text-white px-4 py-2.5 rounded-xl font-semibold text-sm hover:bg-[#00a893] transition-colors"
+            className="bg-[#2563EB] text-white px-4 py-2.5 rounded-xl font-semibold text-sm hover:bg-[#1D4ED8] transition-colors"
           >
             Déposer des CVs
           </Link>
@@ -143,7 +143,7 @@ export default async function DashboardPage() {
                     <td className="px-6 py-4">
                       <Link
                         href={`/dashboard/jobs/${job.id}/candidates`}
-                        className="text-sm text-[#00C2A8] font-semibold hover:underline"
+                        className="text-sm text-[#2563EB] font-semibold hover:underline"
                       >
                         Voir →
                       </Link>
@@ -154,7 +154,7 @@ export default async function DashboardPage() {
                 <tr>
                   <td colSpan={4} className="px-6 py-12 text-center text-gray-400">
                     Aucune offre pour le moment.{' '}
-                    <Link href="/dashboard/jobs/new" className="text-[#00C2A8] font-semibold hover:underline">
+                    <Link href="/dashboard/jobs/new" className="text-[#2563EB] font-semibold hover:underline">
                       Créer une offre
                     </Link>
                   </td>

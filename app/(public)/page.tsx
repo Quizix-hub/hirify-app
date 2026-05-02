@@ -60,14 +60,14 @@ export default function HomePage() {
           <div className="flex-1">
             <h1 className="font-clash text-4xl md:text-5xl lg:text-6xl font-extrabold leading-tight mb-6">
               Arrêtez de trier les CVs manuellement.{' '}
-              <span className="text-[#00C2A8]">Laissez l'IA le faire</span> en quelques minutes.
+              <span className="text-[#2563EB]">Laissez l'IA le faire</span> en quelques minutes.
             </h1>
             <p className="text-gray-300 text-lg md:text-xl mb-8 max-w-xl">
               Déposez vos CVs, décrivez votre poste, et recevez automatiquement une liste classée de vos meilleurs candidats.
             </p>
             <Link
               href="/contact"
-              className="inline-block bg-[#00C2A8] text-white px-8 py-4 rounded-xl font-bold text-lg hover:bg-[#00a893] transition-colors"
+              className="inline-block bg-[#2563EB] text-white px-8 py-4 rounded-xl font-bold text-lg hover:bg-[#1D4ED8] transition-colors"
             >
               Demander une démo
             </Link>
@@ -84,7 +84,7 @@ export default function HomePage() {
               <div className="space-y-3">
                 {[92, 85, 78, 61, 45].map((score, i) => (
                   <div key={i} className="flex items-center gap-3 bg-white/5 rounded-lg p-3">
-                    <div className="w-8 h-8 rounded-full bg-[#00C2A8]/20 flex items-center justify-center text-[#00C2A8] font-bold text-sm">
+                    <div className="w-8 h-8 rounded-full bg-[#2563EB]/20 flex items-center justify-center text-[#2563EB] font-bold text-sm">
                       #{i + 1}
                     </div>
                     <div className="flex-1">
@@ -155,7 +155,7 @@ export default function HomePage() {
             {steps.map((step) => (
               <div key={step.num} className="text-center">
                 <div className="text-5xl mb-4">{step.icon}</div>
-                <div className="text-[#00C2A8] font-extrabold text-lg mb-2">{step.num}</div>
+                <div className="text-[#2563EB] font-extrabold text-lg mb-2">{step.num}</div>
                 <h3 className="font-clash text-xl font-bold text-[#0A1628] mb-3">{step.title}</h3>
                 <p className="text-gray-500">{step.desc}</p>
               </div>
@@ -181,7 +181,7 @@ export default function HomePage() {
       </section>
 
       {/* Final CTA */}
-      <section className="py-20 px-4 bg-[#00C2A8]">
+      <section className="py-20 px-4 bg-[#2563EB]">
         <div className="max-w-3xl mx-auto text-center">
           <h2 className="font-clash text-3xl md:text-4xl font-extrabold text-white mb-8">
             Prêt à transformer votre processus de recrutement ?

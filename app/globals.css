@@ -4,13 +4,13 @@
 
 :root {
   --navy: #0A1628;
-  --teal: #00C2A8;
+  --accent: #2563EB;
   --white: #FFFFFF;
 }
 
 @theme inline {
   --color-navy: #0A1628;
-  --color-teal: #00C2A8;
+  --color-accent: #2563EB;
   --font-sans: 'Plus Jakarta Sans', sans-serif;
 }
 

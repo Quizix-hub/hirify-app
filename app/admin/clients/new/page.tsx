@@ -62,7 +62,7 @@ export default function NewClientPage() {
               value={form.company_name}
               onChange={(e) => setForm({ ...form, company_name: e.target.value })}
               placeholder="Cabinet Diallo RH"
-              className="w-full border border-gray-200 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#00C2A8] focus:border-transparent"
+              className="w-full border border-gray-200 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#2563EB] focus:border-transparent"
             />
           </div>
 
@@ -76,7 +76,7 @@ export default function NewClientPage() {
               value={form.email}
               onChange={(e) => setForm({ ...form, email: e.target.value })}
               placeholder="contact@cabinet.com"
-              className="w-full border border-gray-200 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#00C2A8] focus:border-transparent"
+              className="w-full border border-gray-200 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#2563EB] focus:border-transparent"
             />
           </div>
 
@@ -90,7 +90,7 @@ export default function NewClientPage() {
               value={form.password}
               onChange={(e) => setForm({ ...form, password: e.target.value })}
               placeholder="Minimum 8 caractères"
-              className="w-full border border-gray-200 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#00C2A8] focus:border-transparent"
+              className="w-full border border-gray-200 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#2563EB] focus:border-transparent"
             />
             <p className="text-xs text-gray-400 mt-1">Transmettez ce mot de passe au client par WhatsApp ou email.</p>
           </div>
@@ -102,7 +102,7 @@ export default function NewClientPage() {
             <button
               type="submit"
               disabled={loading}
-              className="flex-1 bg-[#00C2A8] text-white py-3 rounded-xl font-bold hover:bg-[#00a893] transition-colors disabled:opacity-60"
+              className="flex-1 bg-[#2563EB] text-white py-3 rounded-xl font-bold hover:bg-[#1D4ED8] transition-colors disabled:opacity-60"
             >
               {loading ? 'Création...' : 'Créer le client'}
             </button>

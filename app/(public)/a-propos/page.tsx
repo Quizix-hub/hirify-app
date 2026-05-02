@@ -36,7 +36,7 @@ export default function AProposPage() {
         </div>
       </section>
 
-      <section className="py-16 px-4 bg-[#00C2A8]">
+      <section className="py-16 px-4 bg-[#2563EB]">
         <div className="max-w-xl mx-auto text-center">
           <h2 className="font-clash text-3xl font-extrabold text-white mb-6">
             Envie d'en savoir plus ?

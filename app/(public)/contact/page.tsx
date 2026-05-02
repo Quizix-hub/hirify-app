@@ -51,7 +51,7 @@ export default function ContactPage() {
       <section className="py-16 px-4">
         <div className="max-w-lg mx-auto">
           {success ? (
-            <div className="bg-[#00C2A8]/10 border border-[#00C2A8] rounded-2xl p-8 text-center">
+            <div className="bg-[#2563EB]/10 border border-[#2563EB] rounded-2xl p-8 text-center">
               <div className="text-5xl mb-4">✅</div>
               <h2 className="font-clash text-2xl font-extrabold text-[#0A1628] mb-2">
                 Merci !
@@ -70,7 +70,7 @@ export default function ContactPage() {
                   value={form.full_name}
                   onChange={(e) => setForm({ ...form, full_name: e.target.value })}
                   placeholder="Votre nom et prénom"
-                  className="w-full border border-gray-200 rounded-xl px-4 py-3 text-[#0A1628] focus:outline-none focus:ring-2 focus:ring-[#00C2A8] focus:border-transparent"
+                  className="w-full border border-gray-200 rounded-xl px-4 py-3 text-[#0A1628] focus:outline-none focus:ring-2 focus:ring-[#2563EB] focus:border-transparent"
                 />
               </div>
 
@@ -84,7 +84,7 @@ export default function ContactPage() {
                   value={form.company_name}
                   onChange={(e) => setForm({ ...form, company_name: e.target.value })}
                   placeholder="Nom de votre cabinet de recrutement"
-                  className="w-full border border-gray-200 rounded-xl px-4 py-3 text-[#0A1628] focus:outline-none focus:ring-2 focus:ring-[#00C2A8] focus:border-transparent"
+                  className="w-full border border-gray-200 rounded-xl px-4 py-3 text-[#0A1628] focus:outline-none focus:ring-2 focus:ring-[#2563EB] focus:border-transparent"
                 />
               </div>
 
@@ -98,7 +98,7 @@ export default function ContactPage() {
                   value={form.email}
                   onChange={(e) => setForm({ ...form, email: e.target.value })}
                   placeholder="vous@cabinet.com"
-                  className="w-full border border-gray-200 rounded-xl px-4 py-3 text-[#0A1628] focus:outline-none focus:ring-2 focus:ring-[#00C2A8] focus:border-transparent"
+                  className="w-full border border-gray-200 rounded-xl px-4 py-3 text-[#0A1628] focus:outline-none focus:ring-2 focus:ring-[#2563EB] focus:border-transparent"
                 />
               </div>
 
@@ -112,7 +112,7 @@ export default function ContactPage() {
                   value={form.whatsapp}
                   onChange={(e) => setForm({ ...form, whatsapp: e.target.value })}
                   placeholder="+221 77 000 00 00"
-                  className="w-full border border-gray-200 rounded-xl px-4 py-3 text-[#0A1628] focus:outline-none focus:ring-2 focus:ring-[#00C2A8] focus:border-transparent"
+                  className="w-full border border-gray-200 rounded-xl px-4 py-3 text-[#0A1628] focus:outline-none focus:ring-2 focus:ring-[#2563EB] focus:border-transparent"
                 />
               </div>
 
@@ -123,7 +123,7 @@ export default function ContactPage() {
               <button
                 type="submit"
                 disabled={loading}
-                className="w-full bg-[#00C2A8] text-white py-4 rounded-xl font-bold text-lg hover:bg-[#00a893] transition-colors disabled:opacity-60 disabled:cursor-not-allowed"
+                className="w-full bg-[#2563EB] text-white py-4 rounded-xl font-bold text-lg hover:bg-[#1D4ED8] transition-colors disabled:opacity-60 disabled:cursor-not-allowed"
               >
                 {loading ? 'Envoi en cours...' : 'Envoyer ma demande'}
               </button>

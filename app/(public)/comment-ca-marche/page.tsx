@@ -54,7 +54,7 @@ export default function CommentCaMarchePage() {
                 </div>
               </div>
               <div>
-                <div className="text-[#00C2A8] font-extrabold text-sm mb-1 uppercase tracking-wider">
+                <div className="text-[#2563EB] font-extrabold text-sm mb-1 uppercase tracking-wider">
                   Étape {step.num}
                 </div>
                 <h2 className="font-clash text-2xl font-extrabold text-[#0A1628] mb-4">{step.title}</h2>
@@ -67,7 +67,7 @@ export default function CommentCaMarchePage() {
         </div>
       </section>
 
-      <section className="py-16 px-4 bg-[#00C2A8]">
+      <section className="py-16 px-4 bg-[#2563EB]">
         <div className="max-w-xl mx-auto text-center">
           <h2 className="font-clash text-3xl font-extrabold text-white mb-6">
             Prêt à essayer ?

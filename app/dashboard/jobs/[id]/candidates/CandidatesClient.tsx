@@ -66,7 +66,7 @@ function StageDropdown({ candidate, onUpdate }: { candidate: Candidate; onUpdate
       value={candidate.stage}
       onChange={handleChange}
       disabled={loading}
-      className="text-xs border border-gray-200 rounded-lg px-2 py-1.5 bg-white text-[#0A1628] focus:outline-none focus:ring-1 focus:ring-[#00C2A8] disabled:opacity-50"
+      className="text-xs border border-gray-200 rounded-lg px-2 py-1.5 bg-white text-[#0A1628] focus:outline-none focus:ring-1 focus:ring-[#2563EB] disabled:opacity-50"
     >
       {Object.entries(stageLabels).map(([value, label]) => (
         <option key={value} value={value}>{label}</option>
@@ -107,7 +107,7 @@ export default function CandidatesClient({ job, candidates: initial }: { job: Jo
       {/* Header */}
       <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-4 mb-6">
         <div>
-          <Link href="/dashboard/jobs" className="text-sm text-[#00C2A8] hover:underline">
+          <Link href="/dashboard/jobs" className="text-sm text-[#2563EB] hover:underline">
             ← Offres d'emploi
           </Link>
           <h1 className="font-clash text-2xl md:text-3xl font-extrabold text-[#0A1628] mt-1">
@@ -121,7 +121,7 @@ export default function CandidatesClient({ job, candidates: initial }: { job: Jo
         </div>
         <Link
           href={`/dashboard/upload?job_id=${job.id}`}
-          className="bg-[#00C2A8] text-white px-4 py-2.5 rounded-xl font-semibold text-sm hover:bg-[#00a893] transition-colors flex-shrink-0"
+          className="bg-[#2563EB] text-white px-4 py-2.5 rounded-xl font-semibold text-sm hover:bg-[#1D4ED8] transition-colors flex-shrink-0"
         >
           + Ajouter des CVs
         </Link>
@@ -135,7 +135,7 @@ export default function CandidatesClient({ job, candidates: initial }: { job: Jo
             onClick={() => setTab(t.key as typeof tab)}
             className={`px-4 py-2.5 text-sm font-semibold transition-colors border-b-2 -mb-px ${
               tab === t.key
-                ? 'border-[#00C2A8] text-[#00C2A8]'
+                ? 'border-[#2563EB] text-[#2563EB]'
                 : 'border-transparent text-gray-500 hover:text-[#0A1628]'
             }`}
           >
@@ -182,7 +182,7 @@ export default function CandidatesClient({ job, candidates: initial }: { job: Jo
                     {candidate.key_matching_skills?.length > 0 && (
                       <div className="flex flex-wrap gap-1.5 mb-2">
                         {candidate.key_matching_skills.map((skill, i) => (
-                          <span key={i} className="bg-[#00C2A8]/10 text-[#00a893] text-xs px-2.5 py-1 rounded-full font-medium">
+                          <span key={i} className="bg-[#2563EB]/10 text-[#1D4ED8] text-xs px-2.5 py-1 rounded-full font-medium">
                             {skill}
                           </span>
                         ))}
@@ -204,7 +204,7 @@ export default function CandidatesClient({ job, candidates: initial }: { job: Jo
                     <button
                       onClick={() => openCV(candidate)}
                       disabled={cvLoading === candidate.id}
-                      className="mt-3 text-sm text-[#00C2A8] font-semibold hover:underline disabled:opacity-50"
+                      className="mt-3 text-sm text-[#2563EB] font-semibold hover:underline disabled:opacity-50"
                     >
                       {cvLoading === candidate.id ? 'Ouverture...' : '📄 Voir le CV'}
                     </button>
@@ -225,7 +225,7 @@ export default function CandidatesClient({ job, candidates: initial }: { job: Jo
                   <button
                     onClick={() => openCV(candidate)}
                     disabled={cvLoading === candidate.id}
-                    className="mt-2 text-sm text-[#00C2A8] font-semibold hover:underline disabled:opacity-50"
+                    className="mt-2 text-sm text-[#2563EB] font-semibold hover:underline disabled:opacity-50"
                   >
                     {cvLoading === candidate.id ? 'Ouverture...' : '📄 Voir le CV'}
                   </button>

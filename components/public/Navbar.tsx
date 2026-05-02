@@ -15,18 +15,18 @@ export default function Navbar() {
 
         {/* Desktop nav */}
         <div className="hidden md:flex items-center gap-8">
-          <Link href="/" className="text-[#0A1628] font-medium hover:text-[#00C2A8] transition-colors">
+          <Link href="/" className="text-[#0A1628] font-medium hover:text-[#2563EB] transition-colors">
             Accueil
           </Link>
-          <Link href="/comment-ca-marche" className="text-[#0A1628] font-medium hover:text-[#00C2A8] transition-colors">
+          <Link href="/comment-ca-marche" className="text-[#0A1628] font-medium hover:text-[#2563EB] transition-colors">
             Comment ça marche
           </Link>
-          <Link href="/a-propos" className="text-[#0A1628] font-medium hover:text-[#00C2A8] transition-colors">
+          <Link href="/a-propos" className="text-[#0A1628] font-medium hover:text-[#2563EB] transition-colors">
             À propos
           </Link>
           <Link
             href="/contact"
-            className="bg-[#00C2A8] text-white px-5 py-2.5 rounded-lg font-semibold hover:bg-[#00a893] transition-colors"
+            className="bg-[#2563EB] text-white px-5 py-2.5 rounded-lg font-semibold hover:bg-[#1D4ED8] transition-colors"
           >
             Demander une démo
           </Link>
@@ -60,7 +60,7 @@ export default function Navbar() {
           </Link>
           <Link
             href="/contact"
-            className="block bg-[#00C2A8] text-white px-5 py-3 rounded-lg font-semibold text-center"
+            className="block bg-[#2563EB] text-white px-5 py-3 rounded-lg font-semibold text-center"
             onClick={() => setMenuOpen(false)}
           >
             Demander une démo

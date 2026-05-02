@@ -47,7 +47,7 @@ export default async function AdminPage() {
         </h1>
         <Link
           href="/admin/clients/new"
-          className="bg-[#00C2A8] text-white px-5 py-2.5 rounded-xl font-semibold text-sm hover:bg-[#00a893] transition-colors"
+          className="bg-[#2563EB] text-white px-5 py-2.5 rounded-xl font-semibold text-sm hover:bg-[#1D4ED8] transition-colors"
         >
           + Nouveau client
         </Link>
@@ -87,7 +87,7 @@ export default async function AdminPage() {
               {(!companies || companies.length === 0) && (
                 <tr>
                   <td colSpan={5} className="px-6 py-12 text-center text-gray-400">
-                    Aucun client. <Link href="/admin/clients/new" className="text-[#00C2A8] font-semibold">Créer un client</Link>
+                    Aucun client. <Link href="/admin/clients/new" className="text-[#2563EB] font-semibold">Créer un client</Link>
                   </td>
                 </tr>
               )}

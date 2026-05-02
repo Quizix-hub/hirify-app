@@ -27,7 +27,7 @@ export default async function JobsPage() {
         </h1>
         <Link
           href="/dashboard/jobs/new"
-          className="bg-[#00C2A8] text-white px-5 py-2.5 rounded-xl font-semibold text-sm hover:bg-[#00a893] transition-colors"
+          className="bg-[#2563EB] text-white px-5 py-2.5 rounded-xl font-semibold text-sm hover:bg-[#1D4ED8] transition-colors"
         >
           + Nouvelle offre
         </Link>
@@ -83,7 +83,7 @@ export default async function JobsPage() {
           </p>
           <Link
             href="/dashboard/jobs/new"
-            className="inline-block bg-[#00C2A8] text-white px-6 py-3 rounded-xl font-semibold hover:bg-[#00a893] transition-colors"
+            className="inline-block bg-[#2563EB] text-white px-6 py-3 rounded-xl font-semibold hover:bg-[#1D4ED8] transition-colors"
           >
             Créer une offre
           </Link>

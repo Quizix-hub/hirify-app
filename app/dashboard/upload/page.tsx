@@ -129,7 +129,7 @@ function UploadContent() {
         </p>
         <div className="w-full bg-gray-200 rounded-full h-3 mb-2">
           <div
-            className="bg-[#00C2A8] h-3 rounded-full transition-all duration-500"
+            className="bg-[#2563EB] h-3 rounded-full transition-all duration-500"
             style={{ width: `${pct}%` }}
           />
         </div>
@@ -156,7 +156,7 @@ function UploadContent() {
           <select
             value={selectedJobId}
             onChange={(e) => setSelectedJobId(e.target.value)}
-            className="w-full border border-gray-200 rounded-xl px-4 py-3 text-[#0A1628] focus:outline-none focus:ring-2 focus:ring-[#00C2A8] bg-white"
+            className="w-full border border-gray-200 rounded-xl px-4 py-3 text-[#0A1628] focus:outline-none focus:ring-2 focus:ring-[#2563EB] bg-white"
           >
             <option value="">-- Choisir une offre --</option>
             {jobs.map((job) => (
@@ -174,8 +174,8 @@ function UploadContent() {
             {...getRootProps()}
             className={`border-2 border-dashed rounded-xl p-8 text-center cursor-pointer transition-colors ${
               isDragActive
-                ? 'border-[#00C2A8] bg-[#00C2A8]/5'
-                : 'border-gray-200 hover:border-[#00C2A8] hover:bg-gray-50'
+                ? 'border-[#2563EB] bg-[#2563EB]/5'
+                : 'border-gray-200 hover:border-[#2563EB] hover:bg-gray-50'
             }`}
           >
             <input {...getInputProps()} />
@@ -225,7 +225,7 @@ function UploadContent() {
         <button
           onClick={handleProcess}
           disabled={files.length === 0 || !selectedJobId}
-          className="w-full bg-[#00C2A8] text-white py-4 rounded-xl font-bold text-lg hover:bg-[#00a893] transition-colors disabled:opacity-40 disabled:cursor-not-allowed"
+          className="w-full bg-[#2563EB] text-white py-4 rounded-xl font-bold text-lg hover:bg-[#1D4ED8] transition-colors disabled:opacity-40 disabled:cursor-not-allowed"
         >
           Lancer l'analyse IA ({files.length} CV{files.length > 1 ? 's' : ''})
         </button>

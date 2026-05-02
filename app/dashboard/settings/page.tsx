@@ -102,7 +102,7 @@ export default function SettingsPage() {
               value={passwords.new}
               onChange={(e) => setPasswords({ ...passwords, new: e.target.value })}
               placeholder="Minimum 8 caractères"
-              className="w-full border border-gray-200 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#00C2A8] focus:border-transparent"
+              className="w-full border border-gray-200 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#2563EB] focus:border-transparent"
             />
           </div>
           <div>
@@ -115,7 +115,7 @@ export default function SettingsPage() {
               value={passwords.confirm}
               onChange={(e) => setPasswords({ ...passwords, confirm: e.target.value })}
               placeholder="Répétez le nouveau mot de passe"
-              className="w-full border border-gray-200 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#00C2A8] focus:border-transparent"
+              className="w-full border border-gray-200 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#2563EB] focus:border-transparent"
             />
           </div>
 
