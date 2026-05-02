@@ -7,60 +7,54 @@ export default function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false)
 
   return (
-    <nav className="w-full bg-white border-b border-gray-100 sticky top-0 z-50">
+    <nav className="w-full bg-white border-b border-slate-100 sticky top-0 z-50 shadow-sm">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 py-4 flex items-center justify-between">
-        <Link href="/" className="font-clash text-2xl font-extrabold text-[#0A1628]">
+        <Link href="/" className="font-clash text-2xl font-extrabold text-[#0A1628] tracking-tight">
           Hirify
         </Link>
 
-        {/* Desktop nav */}
+        {/* Desktop */}
         <div className="hidden md:flex items-center gap-8">
-          <Link href="/" className="text-[#0A1628] font-medium hover:text-[#2563EB] transition-colors">
+          <Link href="/" className="text-slate-500 font-medium hover:text-[#0A1628] transition-colors text-sm">
             Accueil
           </Link>
-          <Link href="/comment-ca-marche" className="text-[#0A1628] font-medium hover:text-[#2563EB] transition-colors">
+          <Link href="/comment-ca-marche" className="text-slate-500 font-medium hover:text-[#0A1628] transition-colors text-sm">
             Comment ça marche
           </Link>
-          <Link href="/a-propos" className="text-[#0A1628] font-medium hover:text-[#2563EB] transition-colors">
+          <Link href="/a-propos" className="text-slate-500 font-medium hover:text-[#0A1628] transition-colors text-sm">
             À propos
           </Link>
           <Link
             href="/contact"
-            className="bg-[#2563EB] text-white px-5 py-2.5 rounded-lg font-semibold hover:bg-[#1D4ED8] transition-colors"
+            className="text-white px-5 py-2.5 rounded-xl font-semibold text-sm transition-all duration-200 hover:opacity-90"
+            style={{ background: 'linear-gradient(135deg, #2563EB, #3B82F6)', boxShadow: '0 2px 12px rgba(37,99,235,0.3)' }}
           >
             Demander une démo
           </Link>
         </div>
 
-        {/* Mobile menu button */}
-        <button
-          className="md:hidden text-[#0A1628] p-2"
-          onClick={() => setMenuOpen(!menuOpen)}
-          aria-label="Menu"
-        >
+        {/* Mobile button */}
+        <button className="md:hidden p-2" onClick={() => setMenuOpen(!menuOpen)} aria-label="Menu">
           <div className="space-y-1.5">
-            <span className={`block w-6 h-0.5 bg-[#0A1628] transition-all ${menuOpen ? 'rotate-45 translate-y-2' : ''}`} />
-            <span className={`block w-6 h-0.5 bg-[#0A1628] transition-all ${menuOpen ? 'opacity-0' : ''}`} />
-            <span className={`block w-6 h-0.5 bg-[#0A1628] transition-all ${menuOpen ? '-rotate-45 -translate-y-2' : ''}`} />
+            <span className={`block w-5 h-0.5 bg-[#0A1628] transition-all origin-center ${menuOpen ? 'rotate-45 translate-y-2' : ''}`} />
+            <span className={`block w-5 h-0.5 bg-[#0A1628] transition-all ${menuOpen ? 'opacity-0' : ''}`} />
+            <span className={`block w-5 h-0.5 bg-[#0A1628] transition-all origin-center ${menuOpen ? '-rotate-45 -translate-y-2' : ''}`} />
           </div>
         </button>
       </div>
 
       {/* Mobile menu */}
       {menuOpen && (
-        <div className="md:hidden bg-white border-t border-gray-100 px-4 py-4 space-y-4">
-          <Link href="/" className="block text-[#0A1628] font-medium py-2" onClick={() => setMenuOpen(false)}>
-            Accueil
-          </Link>
-          <Link href="/comment-ca-marche" className="block text-[#0A1628] font-medium py-2" onClick={() => setMenuOpen(false)}>
-            Comment ça marche
-          </Link>
-          <Link href="/a-propos" className="block text-[#0A1628] font-medium py-2" onClick={() => setMenuOpen(false)}>
-            À propos
-          </Link>
+        <div className="md:hidden bg-white border-t border-slate-100 px-4 py-4 space-y-3">
+          {['/', '/comment-ca-marche', '/a-propos'].map((href, i) => (
+            <Link key={href} href={href} className="block text-slate-600 font-medium py-2 text-sm" onClick={() => setMenuOpen(false)}>
+              {['Accueil', 'Comment ça marche', 'À propos'][i]}
+            </Link>
+          ))}
           <Link
             href="/contact"
-            className="block bg-[#2563EB] text-white px-5 py-3 rounded-lg font-semibold text-center"
+            className="block text-white px-5 py-3 rounded-xl font-semibold text-center text-sm"
+            style={{ background: 'linear-gradient(135deg, #2563EB, #3B82F6)' }}
             onClick={() => setMenuOpen(false)}
           >
             Demander une démo
