@@ -17,7 +17,7 @@ export default function AProposPage() {
           <p className="text-sm font-semibold text-blue-400 uppercase tracking-widest mb-4">Notre histoire</p>
           <h1 className="font-clash text-4xl md:text-5xl font-extrabold mb-4">À propos</h1>
           <p className="text-slate-300 text-lg max-w-xl mx-auto">
-            Hirify est né d'une réalité vécue sur le terrain du recrutement en Afrique.
+            Hirify est né d'une réalité vécue sur le terrain du recrutement à travers l'Afrique.
           </p>
         </div>
       </section>
@@ -28,10 +28,10 @@ export default function AProposPage() {
           <div className="rounded-2xl p-8 border border-slate-100 bg-slate-50">
             <h2 className="font-clash text-2xl font-extrabold text-[#0A1628] mb-4">Notre histoire</h2>
             <p className="text-slate-600 leading-relaxed mb-4">
-              Hirify est né de l'observation directe du travail quotidien d'un cabinet de recrutement à Dakar, au Sénégal. Des équipes entières passaient leurs journées à lire manuellement des centaines de CVs pour chaque offre d'emploi — un processus épuisant, chronophage, et source d'erreurs humaines inévitables. Les meilleurs candidats étaient souvent manqués, noyés dans la masse des dossiers non qualifiés.
+              Hirify est né de l'observation directe du travail quotidien des cabinets de recrutement à travers l'Afrique. Des équipes entières passent leurs journées à lire manuellement des centaines de CVs pour chaque offre d'emploi — un processus épuisant, chronophage, et source d'erreurs humaines inévitables. Les meilleurs candidats sont souvent manqués, noyés dans la masse des dossiers non qualifiés.
             </p>
             <p className="text-slate-600 leading-relaxed">
-              Face à ce constat, nous avons décidé de créer un outil qui automatise entièrement cette étape : lire, filtrer, et classer les CVs grâce à l'intelligence artificielle, pour que les recruteurs puissent se concentrer sur ce qui compte vraiment — les entretiens et les relations humaines.
+              Face à ce constat, nous avons créé un outil qui automatise entièrement cette étape : lire, filtrer, et classer les CVs grâce à l'intelligence artificielle, pour que les recruteurs puissent se concentrer sur ce qui compte vraiment — les entretiens et les relations humaines.
             </p>
           </div>
 
@@ -43,12 +43,12 @@ export default function AProposPage() {
               className="pointer-events-none absolute top-0 right-0 w-64 h-64 opacity-10"
               style={{ background: 'radial-gradient(circle, #3B82F6, transparent)', transform: 'translate(30%, -30%)' }}
             />
-            <h2 className="relative font-clash text-2xl font-extrabold mb-4">Pourquoi l'Afrique ?</h2>
+            <h2 className="relative font-clash text-2xl font-extrabold mb-4">Pensé pour l'Afrique</h2>
             <p className="relative text-slate-300 leading-relaxed mb-4">
-              Hirify est conçu spécifiquement pour le marché africain, et plus particulièrement pour l'Afrique de l'Ouest francophone. Nous comprenons les réalités locales : la diversité des formats de CV, le volume important de candidatures pour chaque offre, et les besoins spécifiques des cabinets qui opèrent dans un contexte où chaque ressource compte.
+              Hirify est conçu spécifiquement pour les réalités du continent africain. Nous comprenons les particularités locales : la diversité des formats de CV, le volume important de candidatures, les contraintes de connexion internet variable, et les besoins spécifiques des cabinets qui opèrent dans un contexte où chaque ressource compte.
             </p>
             <p className="relative text-slate-300 leading-relaxed">
-              Toute l'interface est en français, pensée pour les professionnels du recrutement au Sénégal, en Côte d'Ivoire, et dans toute la région. Notre ambition est de rendre l'IA accessible et utile pour les entreprises africaines, sans complexité inutile.
+              Disponible dans toutes les langues majeures du continent — français, anglais, arabe, portugais, swahili, haoussa, yoruba, zoulou et bien d'autres. Notre ambition est de rendre l'IA accessible et utile aux entreprises de toute l'Afrique, sans complexité inutile.
             </p>
           </div>
         </div>

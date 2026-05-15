@@ -30,3 +30,18 @@ body {
   font-weight: 800;
   letter-spacing: -0.03em;
 }
+
+/* Hide Google Translate's default UI — we use a custom switcher */
+.goog-te-banner-frame,
+.skiptranslate iframe,
+#goog-gt-tt,
+.goog-te-balloon-frame,
+.goog-tooltip,
+.goog-tooltip:hover,
+.goog-text-highlight {
+  display: none !important;
+  box-shadow: none !important;
+  background-color: transparent !important;
+}
+body { top: 0 !important; }
+font { background-color: transparent !important; box-shadow: none !important; }

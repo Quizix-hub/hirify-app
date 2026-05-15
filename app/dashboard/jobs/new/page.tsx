@@ -105,7 +105,7 @@ export default function NewJobPage() {
             required
             value={form.required_skills}
             onChange={(e) => setForm({ ...form, required_skills: e.target.value })}
-            placeholder="Ex: Excel, Sage Comptabilité, OHADA, Reporting financier"
+            placeholder="Ex: Excel, Comptabilité, Reporting financier, Anglais courant"
             className="w-full border border-gray-200 rounded-xl px-4 py-3 text-[#0A1628] focus:outline-none focus:ring-2 focus:ring-[#2563EB] focus:border-transparent"
           />
           <p className="text-xs text-gray-400 mt-1">Séparez les compétences par des virgules</p>
@@ -135,7 +135,7 @@ export default function NewJobPage() {
             type="text"
             value={form.location}
             onChange={(e) => setForm({ ...form, location: e.target.value })}
-            placeholder="Ex: Dakar, Abidjan, Télétravail..."
+            placeholder="Ex: Lagos, Nairobi, Casablanca, Le Cap, Télétravail..."
             className="w-full border border-gray-200 rounded-xl px-4 py-3 text-[#0A1628] focus:outline-none focus:ring-2 focus:ring-[#2563EB] focus:border-transparent"
           />
         </div>

@@ -167,7 +167,7 @@ export default function HomePage() {
               Vous reconnaissez-vous ?
             </h2>
             <p className="text-slate-500 max-w-xl mx-auto">
-              Les cabinets de recrutement africains font face à ces défis chaque jour.
+              Les cabinets de recrutement à travers l'Afrique font face à ces défis chaque jour.
             </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
@@ -193,7 +193,7 @@ export default function HomePage() {
               Hirify règle tout ça
             </h2>
             <p className="text-slate-500 max-w-xl mx-auto">
-              Une plateforme pensée pour les réalités du marché africain.
+              Une plateforme pensée pour les réalités du continent africain.
             </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-5">

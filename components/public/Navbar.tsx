@@ -2,6 +2,7 @@
 
 import { useState } from 'react'
 import Link from 'next/link'
+import LanguageSwitcher from './LanguageSwitcher'
 
 export default function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false)
@@ -14,7 +15,7 @@ export default function Navbar() {
         </Link>
 
         {/* Desktop */}
-        <div className="hidden md:flex items-center gap-8">
+        <div className="hidden md:flex items-center gap-7">
           <Link href="/" className="text-slate-500 font-medium hover:text-[#0A1628] transition-colors text-sm">
             Accueil
           </Link>
@@ -23,6 +24,10 @@ export default function Navbar() {
           </Link>
           <Link href="/a-propos" className="text-slate-500 font-medium hover:text-[#0A1628] transition-colors text-sm">
             À propos
+          </Link>
+          <LanguageSwitcher />
+          <Link href="/login" className="text-slate-700 font-semibold text-sm hover:text-[#0A1628] transition-colors">
+            Connexion
           </Link>
           <Link
             href="/contact"
@@ -34,21 +39,24 @@ export default function Navbar() {
         </div>
 
         {/* Mobile button */}
-        <button className="md:hidden p-2" onClick={() => setMenuOpen(!menuOpen)} aria-label="Menu">
-          <div className="space-y-1.5">
-            <span className={`block w-5 h-0.5 bg-[#0A1628] transition-all origin-center ${menuOpen ? 'rotate-45 translate-y-2' : ''}`} />
-            <span className={`block w-5 h-0.5 bg-[#0A1628] transition-all ${menuOpen ? 'opacity-0' : ''}`} />
-            <span className={`block w-5 h-0.5 bg-[#0A1628] transition-all origin-center ${menuOpen ? '-rotate-45 -translate-y-2' : ''}`} />
-          </div>
-        </button>
+        <div className="md:hidden flex items-center gap-2">
+          <LanguageSwitcher />
+          <button className="p-2" onClick={() => setMenuOpen(!menuOpen)} aria-label="Menu">
+            <div className="space-y-1.5">
+              <span className={`block w-5 h-0.5 bg-[#0A1628] transition-all origin-center ${menuOpen ? 'rotate-45 translate-y-2' : ''}`} />
+              <span className={`block w-5 h-0.5 bg-[#0A1628] transition-all ${menuOpen ? 'opacity-0' : ''}`} />
+              <span className={`block w-5 h-0.5 bg-[#0A1628] transition-all origin-center ${menuOpen ? '-rotate-45 -translate-y-2' : ''}`} />
+            </div>
+          </button>
+        </div>
       </div>
 
       {/* Mobile menu */}
       {menuOpen && (
         <div className="md:hidden bg-white border-t border-slate-100 px-4 py-4 space-y-3">
-          {['/', '/comment-ca-marche', '/a-propos'].map((href, i) => (
+          {['/', '/comment-ca-marche', '/a-propos', '/login'].map((href, i) => (
             <Link key={href} href={href} className="block text-slate-600 font-medium py-2 text-sm" onClick={() => setMenuOpen(false)}>
-              {['Accueil', 'Comment ça marche', 'À propos'][i]}
+              {['Accueil', 'Comment ça marche', 'À propos', 'Connexion'][i]}
             </Link>
           ))}
           <Link

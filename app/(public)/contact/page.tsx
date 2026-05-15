@@ -111,7 +111,7 @@ export default function ContactPage() {
                   required
                   value={form.whatsapp}
                   onChange={(e) => setForm({ ...form, whatsapp: e.target.value })}
-                  placeholder="+221 77 000 00 00"
+                  placeholder="+XXX XX XXX XX XX"
                   className="w-full border border-gray-200 rounded-xl px-4 py-3 text-[#0A1628] focus:outline-none focus:ring-2 focus:ring-[#2563EB] focus:border-transparent"
                 />
               </div>
